@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nitin Uttam Patil — Resume</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Inter, Arial, sans-serif;
+      background: #0f172a;
+      color: #0f172a;
+      padding: 32px 16px;
+      line-height: 1.55;
+    }
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      color: #e2e8f0;
+    }
+    .toolbar-actions { display: flex; gap: 10px; }
+    .btn {
+      padding: 9px 16px;
+      border-radius: 8px;
+      border: 1px solid #38bdf8;
+      background: #0284c7;
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn-secondary {
+      background: transparent;
+      color: #e2e8f0;
+      border-color: #475569;
+    }
+    .resume-page {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 44px 48px;
+      border-radius: 12px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+    header {
+      border-bottom: 2px solid #0284c7;
+      padding-bottom: 16px;
+      margin-bottom: 22px;
+    }
+    h1 { font-size: 1.9rem; color: #0f172a; letter-spacing: -0.02em; }
+    .tagline { color: #0369a1; font-weight: 600; margin-top: 4px; }
+    .contact-line {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: #475569;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+    }
+    section { margin-bottom: 22px; }
+    h2 {
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #0284c7;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+    }
+    h3 { font-size: 1rem; color: #0f172a; }
+    .sub { color: #475569; font-size: 0.92rem; margin-bottom: 6px; }
+    p, li { font-size: 0.94rem; color: #334155; }
+    ul { padding-left: 18px; }
+    li { margin-bottom: 5px; }
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      list-style: none;
+      padding: 0;
+    }
+    .skills-list li {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      padding: 4px 12px;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #0f172a;
+      margin: 0;
+    }
+    @media print {
+      body { background: #ffffff; padding: 0; }
+      .toolbar { display: none; }
+      .resume-page { box-shadow: none; padding: 24px; border-radius: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span>Resume Preview (Printable / Save as PDF)</span>
+    <div class="toolbar-actions">
+      <a href="../index.html" class="btn btn-secondary">Back to Portfolio</a>
+      <button type="button" class="btn" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+  </div>
+
+  <main class="resume-page">
+    <header>
+      <h1>Nitin Uttam Patil</h1>
+      <p class="tagline">Computer Engineering Student | Aspiring Software Developer | Tech Enthusiast</p>
+      <div class="contact-line">
+        <span>Location: Surat, Gujarat, India</span>
+        <span>Email: patilnitin312008@gmail.com</span>
+        <span>Phone: +91 7016134961</span>
+        <span>LinkedIn: [LinkedIn Profile Placeholder]</span>
+        <span>GitHub: [GitHub Profile Placeholder]</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p>
+        Passionate Computer Engineering Diploma student currently in the 5th Semester at Bhagwan Mahavir Polytechnic.
+        Interested in Web Development, App Development, and Software Engineering, with a strong commitment to continuous learning and turning ideas into practical digital solutions.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <h3>Diploma in Computer Engineering (5th Semester)</h3>
+      <p class="sub">Bhagwan Mahavir Polytechnic</p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <h3>Computer Operator — Gurumauli Enterprise</h3>
+      <p class="sub">Employment Type: Full Time</p>
+      <p>Managing daily computer operations, structured document preparation, and office digital workflows.</p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <ul class="skills-list">
+        <li>Python</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>MS Word</li>
+        <li>Basic Programming</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <ul>
+        <li>
+          <strong>Temperature Based Fan Speed Controller</strong> — An Arduino-based project that automatically controls fan speed according to temperature. <em>(Technologies: Arduino, DHT11 Sensor, L298N Motor Driver, C++)</em>
+        </li>
+        <li>
+          <strong>Personal Portfolio Website</strong> — A responsive website showcasing profile, skills, projects, and achievements. <em>(Technologies: HTML, CSS, JavaScript)</em>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
